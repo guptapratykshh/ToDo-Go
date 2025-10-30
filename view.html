@@ -1,0 +1,11 @@
+<h1>To Do List</h1>
+<div>
+    {{.ToDoCount}} things to do:
+    <a href="/new">Add a new Todo</a>
+</div>
+<div>
+    {{range .ToDos}}
+    <p>{{.}}</p>
+    {{end}}
+</div>
+</html>
